@@ -29,4 +29,4 @@ Binding procedural or institutional requirements come first, followed by explici
 
 ## Licence
 
-MIT. See the [LICENSE](./LICENSE) file.
+[MIT Non-Commercial (MIT-NC)](./LICENSE). Commercial use, including using this skill to provide paid services, requires prior written permission from the copyright holder.
