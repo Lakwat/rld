@@ -1,7 +1,7 @@
 ---
 name: restrained-legal-drafting
 description: Draft and format restrained, conventional legal documents intended as formal attachments or standalone filings. Use when the user wants dense black-and-white legal prose without report styling, tables, decorative elements, repeated page headings, or AI-generated clutter. This skill governs drafting presentation and editorial discipline, not jurisdiction-specific filing requirements.
-license: MIT-NC
+license: LicenseRef-MITNC-1.0
 compatibility: Works as a portable Agent Skill. Document-generation tools are optional; when available, use them to produce DOCX or PDF while preserving these rules.
 metadata:
   author: Lakwat
